@@ -1,0 +1,58 @@
+#loans .data-card-header {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#loans .header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#loans .table-actions {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#loans .action-delete {
+    color: #287d62;
+    background: #eaf7f1;
+}
+
+#loans .action-delete:hover {
+    background: #ddf1e8;
+}
+
+#loan-form select {
+    width: 100%;
+    height: 39px;
+    padding: 0 11px;
+    color: #344158;
+    background: #fbfcfe;
+    border: 1px solid #e3e8f0;
+    border-radius: 7px;
+    outline: none;
+    font-size: 11px;
+}
+
+#loan-form select:focus {
+    background: #fff;
+    border-color: #8ca6e8;
+    box-shadow: 0 0 0 3px rgba(82, 120, 216, .1);
+}
+
+#loan-form select:disabled {
+    color: #929daf;
+    background: #f1f3f6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 760px) {
+    #loans .header-actions {
+        justify-content: flex-start;
+        width: 100%;
+    }
+}

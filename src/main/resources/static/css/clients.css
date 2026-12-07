@@ -1,0 +1,46 @@
+.action-books {
+    color: #287d62;
+    background: #eaf7f1;
+}
+
+.action-books:hover {
+    background: #ddf1e8;
+}
+
+.client-books-dialog {
+    width: min(680px, calc(100% - 30px));
+    max-width: 680px;
+}
+
+.client-books-dialog .table-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.client-books-dialog table {
+    width: 100%;
+    min-width: 430px;
+    border-collapse: collapse;
+}
+
+.client-books-dialog th {
+    padding: 11px 12px;
+    color: #8794a9;
+    background: #f8f9fc;
+    font-size: 9px;
+    font-weight: 700;
+    text-align: left;
+}
+
+.client-books-dialog td {
+    padding: 12px;
+    color: #647187;
+    border-top: 1px solid #f0f2f6;
+    font-size: 10px;
+}
+
+.client-books-dialog .empty-books-message {
+    padding: 25px;
+    color: #8b98aa;
+    text-align: center;
+}

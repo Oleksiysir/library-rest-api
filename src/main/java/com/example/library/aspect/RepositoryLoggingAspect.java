@@ -4,15 +4,20 @@ import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.Around;
 import org.aspectj.lang.annotation.Aspect;
 import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Component;
+import org.springframework.beans.factory.annotation.Qualifier;
 
 @Aspect
 @Component
 public class RepositoryLoggingAspect {
 
-    private static final Logger logger =
-            LoggerFactory.getLogger(RepositoryLoggingAspect.class);
+    private final Logger logger;
+
+    public RepositoryLoggingAspect(
+            @Qualifier("repositoryLogger") Logger logger
+    ) {
+        this.logger = logger;
+    }
 
     @Around("bean(*Repository)")
     public Object logRepositoryMethods(ProceedingJoinPoint joinPoint)
